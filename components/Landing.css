@@ -1,0 +1,75 @@
+@keyframes rise-in {
+  from {
+    transform: translateY(18px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes float-phone {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes slide-shots {
+  0%,
+  28% {
+    transform: translateX(0);
+  }
+  33%,
+  61% {
+    transform: translateX(-100%);
+  }
+  66%,
+  94% {
+    transform: translateX(-200%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.landing-hero,
+.landing-copy,
+.landing-gallery {
+  animation: rise-in 700ms ease both;
+}
+
+.landing-copy {
+  animation-delay: 120ms;
+}
+
+.landing-gallery {
+  animation-delay: 220ms;
+}
+
+.landing-phone {
+  animation: float-phone 3.2s ease-in-out 3;
+}
+
+.landing-track {
+  display: flex;
+  width: 300%;
+  animation: slide-shots 9s ease-in-out 1 forwards;
+}
+
+.landing-track img {
+  width: 33.333%;
+  display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landing-hero,
+  .landing-copy,
+  .landing-gallery,
+  .landing-phone,
+  .landing-track {
+    animation: none;
+  }
+}

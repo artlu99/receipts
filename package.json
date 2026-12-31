@@ -1,0 +1,22 @@
+{
+  "name": "receipts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "one dev",
+    "check": "one check",
+    "test": "one test",
+    "build": "node scripts/build.mjs",
+    "screenshots": "node scripts/capture-screenshots.mjs",
+    "deploy": "node scripts/build.mjs && cf deploy --prebuilt --force",
+    "types": "cf workers types"
+  },
+  "devDependencies": {
+    "@cloudflare/build-output-utils": "^1.0.3",
+    "@cloudflare/config": "^1.2.0",
+    "@cloudflare/runtime-types": "^1.0.8",
+    "cf": "^1.2.0",
+    "esbuild": "^0.28.2"
+  }
+}

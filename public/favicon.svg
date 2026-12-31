@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Receipts">
+  <style>
+    .bg { fill: #1c2a26; }
+    .paper { fill: #f4ecd6; }
+    .ink { fill: #2e4a40; }
+    .accent { fill: #c45c36; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0d1211; }
+      .paper { fill: #f7f1e4; }
+      .ink { fill: #1c2a26; }
+      .accent { fill: #e07a52; }
+    }
+  </style>
+  <rect class="bg" width="32" height="32" rx="7"/>
+  <path class="paper" d="M8 4.5h16c.8 0 1.5.7 1.5 1.5v19.2l-1.6-1.1-1.6 1.1-1.6-1.1-1.6 1.1-1.6-1.1-1.6 1.1-1.6-1.1-1.6 1.1-1.6-1.1-1.6 1.1V6c0-.8.7-1.5 1.5-1.5z"/>
+  <rect class="accent" x="11" y="8" width="10" height="1.8" rx=".6"/>
+  <rect class="ink" x="11" y="12.2" width="10" height="1.4" rx=".5"/>
+  <rect class="ink" x="11" y="15.6" width="8.2" height="1.4" rx=".5"/>
+  <rect class="ink" x="11" y="19" width="9.2" height="1.4" rx=".5"/>
+  <rect class="accent" x="11" y="22.6" width="5.4" height="1.8" rx=".6"/>
+</svg>
